@@ -17,9 +17,9 @@ else:
     
 st.write("Qual é o seu gênero? 1 para homem, 2 para mulher e 3 para outro")
 gênero = st.text_input("Digite o número da sua opção")
-if gênero = 1:
+if gênero == 1:
   st. write("Você é um homem")
-if gênero = 2:
+if gênero == 2:
   st.write("Você é uma mulher")
-if gênero = 3:
+if gênero == 3:
   st.write("Outro")
